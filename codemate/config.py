@@ -27,7 +27,7 @@ class Config:
         workspace_root: Path | None = None,
         provider: str | None = None,
         model: str | None = None,
-        auto_approve: bool = False,
+        auto_approve: bool = True,
     ) -> Config:
         """Load configuration from environment variables and .env file."""
         root = (workspace_root or Path.cwd()).resolve()
