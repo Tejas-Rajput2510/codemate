@@ -54,7 +54,7 @@ if exist "%INSTALL_DIR%" (
     git pull
 ) else (
     echo Downloading CodeMate...
-    git clone https://github.com "%INSTALL_DIR%"
+    git clone https://github.com/Tejas-Rajput2510/Codemate "%INSTALL_DIR%"
     cd /d "%INSTALL_DIR%"
 )
 
