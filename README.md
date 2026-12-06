@@ -10,28 +10,40 @@ An interactive AI coding assistant CLI powered by Google Gemini (with optional O
 
 ## Setup
 
-1. Activate the virtual environment:
+1. **Clone the repository** (or download the ZIP from GitHub and extract it):
    ```powershell
-   .\.venv\Scripts\Activate.ps1
+   git clone https://github.com/Tejas-Rajput2510/codemate.git
+   cd codemate
    ```
-2. Copy `.env.example` to `.env` and add your API key:
+2. **Create a virtual environment and install CodeMate:**
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -e .
+   ```
+3. **Configure your API key:**
+   Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey), then copy `.env.example` to `.env`:
    ```powershell
    Copy-Item .env.example .env
    ```
-   Set `GEMINI_API_KEY` in `.env` (get one from Google AI Studio).
-3. Run CodeMate:
+   Open `.env` and set your key and model:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   CODEMATE_MODEL=gemini-3.5-flash-lite
+   ```
+4. **Run CodeMate:**
    ```powershell
-   codemate
+   .\.venv\Scripts\codemate.exe
    ```
    Or target a specific project folder:
    ```powershell
-   codemate --dir "C:\path\to\your\project"
+   .\.venv\Scripts\codemate.exe --dir "C:\path\to\your\project"
    ```
 
 ## Slash Commands
 - `/help` — Show available commands
 - `/files` — List files in the workspace
-- `/model <name>` — Switch model (e.g. `/model gemini-2.5-pro`)
+- `/models` — List available models for your API key
+- `/model <name>` — Switch model (e.g. `/model gemini-3.5-flash-lite`)
 - `/auto` — Toggle auto-approval for file edits
 - `/clear` — Reset conversation history
 - `/exit` — Exit CodeMate
