@@ -41,7 +41,7 @@ An interactive AI coding assistant CLI powered by Google Gemini (with optional O
 
    For easier access, you can also add CodeMate to the PATH temporarily. Open Powershell as administrator and run:
    ```powershell
-   & "%USERPROFILE%\Downloads\codemate-main\codemate-main\.venv\Scripts\Activate.ps1"
+   & "$env:USERPROFILE\Downloads\codemate-main\codemate-main\.venv\Scripts\Activate.ps1"
    ```
    After that, you can just type:
    ```powershell
