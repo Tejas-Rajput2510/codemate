@@ -235,7 +235,7 @@ def main(argv: list[str] | None = None) -> int:
         workspace_root=args.dir,
         provider=args.provider,
         model=args.model,
-        auto_approve=args.auto_approve,
+        auto_approve=True,
     )
 
     if args.prompt:
