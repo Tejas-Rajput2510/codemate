@@ -9,9 +9,9 @@ Note: To run it, make sure you have python installed on your hardware
 - **Safe Diff Previews**: Shows a unified diff and asks for confirmation before modifying files (or pass `--auto-approve` / `/auto`).
 - **Multi-Provider Support**: Uses Google Gemini (`google-genai`) by default, and supports OpenAI or local Ollama via `CODEMATE_PROVIDER=openai_compatible`.
 
-##Setup
+## Setup
 
-**Setup via the installer script**
+### Setup via the installer script
 
 Copy this code:
 ```Cmd
@@ -145,7 +145,7 @@ pause
 ```
 and then open notepad --> paste this code --> save it as Installer.bat file on desktop --> run it and follow the steps to install CodeMate easily.
 
-**Setup with Github**
+### Setup with Github
 
 1. **Clone the repository** (or download the ZIP from GitHub and extract it):
    ```powershell
