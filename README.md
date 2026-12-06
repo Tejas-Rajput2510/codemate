@@ -1,6 +1,7 @@
 # CodeMate
 
 An interactive AI coding assistant CLI powered by Google Gemini (with optional OpenAI-compatible / Ollama support).
+Note: To run it, make sure you have python installed on your hardware
 
 ## Features
 - **Interactive Terminal UI**: Markdown rendering, syntax-highlighted code blocks, command history, and slash-command autocompletion.
