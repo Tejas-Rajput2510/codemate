@@ -56,3 +56,5 @@ An interactive AI coding assistant CLI powered by Google Gemini (with optional O
 - `/auto` — Toggle auto-approval for file edits
 - `/clear` — Reset conversation history
 - `/exit` — Exit CodeMate
+
+If you want to create files, make sure that you type '/auto' first so that it can auto-approve file creations.
