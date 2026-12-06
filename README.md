@@ -58,4 +58,3 @@ Note: To run it, make sure you have python installed on your hardware
 - `/clear` — Reset conversation history
 - `/exit` — Exit CodeMate
 
-If you want to create files, make sure that you type '/auto' first so that it can auto-approve file creations.
