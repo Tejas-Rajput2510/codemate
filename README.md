@@ -43,7 +43,11 @@ An interactive AI coding assistant CLI powered by Google Gemini (with optional O
    ```powershell
    & "%USERPROFILE%\Downloads\codemate-main\codemate-main\.venv\Scripts\Activate.ps1"
    ```
-
+   After that, you can just type:
+   ```powershell
+   codemate --dir "C:\path\to\your\project"
+   ```
+   and then you can work with it easily.
 ## Slash Commands
 - `/help` — Show available commands
 - `/files` — List files in the workspace
